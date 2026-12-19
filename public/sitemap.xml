@@ -8,12 +8,12 @@
   <url>
     <loc>https://bandwagonghost.github.io/</loc>
     <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/news/</loc>
     <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/news/bandwagonhost-entry-plan-discontinued-2026/</loc>
@@ -28,7 +28,7 @@
   <url>
     <loc>https://bandwagonghost.github.io/reviews/</loc>
     <lastmod>2026-10-12</lastmod>
-    <priority>0.5</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/blog/bandwagonhost-sites-access-guide/</loc>
@@ -38,7 +38,7 @@
   <url>
     <loc>https://bandwagonghost.github.io/blog/</loc>
     <lastmod>2026-09-30</lastmod>
-    <priority>0.5</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/blog/what-is-cn2-gia-and-why-needed/</loc>
@@ -58,7 +58,7 @@
   <url>
     <loc>https://bandwagonghost.github.io/comparisons/</loc>
     <lastmod>2026-09-23</lastmod>
-    <priority>0.5</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/comparisons/bandwagonhost-vs-greencloud/</loc>
@@ -98,7 +98,7 @@
   <url>
     <loc>https://bandwagonghost.github.io/tutorials/</loc>
     <lastmod>2026-09-27</lastmod>
-    <priority>0.5</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/tutorials/bandwagonhost-snapshots-and-backups-guide/</loc>
@@ -217,7 +217,7 @@
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/news/bandwagonhost-11-11-coupon/</loc>
-    <lastmod>2025-11-11</lastmod>
+    <lastmod>2025-11-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -282,7 +282,7 @@
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/news/bandwagonhost-debian-13-trixie-support/</loc>
-    <lastmod>2025-08-13</lastmod>
+    <lastmod>2025-08-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/blog/why-bandwagonhost-expensive-analysis/</loc>
-    <lastmod>2025-08-01</lastmod>
+    <lastmod>2026-09-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -392,7 +392,7 @@
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/comparisons/bandwagonhost-vs-dmit/</loc>
-    <lastmod>2025-07-14</lastmod>
+    <lastmod>2025-07-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -407,7 +407,7 @@
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/comparisons/bandwagonhost-vs-hostdare/</loc>
-    <lastmod>2025-07-13</lastmod>
+    <lastmod>2025-07-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -427,7 +427,7 @@
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/tutorials/bandwagonhost-renewal-guide/</loc>
-    <lastmod>2025-07-11</lastmod>
+    <lastmod>2026-03-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -438,7 +438,7 @@
   <url>
     <loc>https://bandwagonghost.github.io/datacenters/</loc>
     <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/tutorials/bandwagonhost-refund-guide/</loc>
@@ -458,26 +458,22 @@
   <url>
     <loc>https://bandwagonghost.github.io/buying-guide/</loc>
     <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/deals/</loc>
     <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/plans/</loc>
     <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/blog/bandwagonhost-personal-experience/</loc>
     <lastmod>2025-07-06</lastmod>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bandwagonghost.github.io/tags/</loc>
-    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://bandwagonghost.github.io/archives/</loc>
