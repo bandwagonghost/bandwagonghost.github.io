@@ -6,7 +6,7 @@
     <description>Recent content in 技术博客 on 搬瓦工中文指南</description>
     <generator>Hugo -- 0.147.6</generator>
     <language>zh</language>
-    <lastBuildDate>Wed, 30 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bandwagonghost.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2026 年搬瓦工官方镜像域名汇总与打不开的解决方法</title>
@@ -114,14 +114,14 @@
       <description>市面上不少 VPS 商家都宣称提供 CN2 GIA 优化线路，但搬瓦工的 CN2 GIA 一直被认为更稳定、延迟更低、丢包更少。它到底和其他家的 CN2 GIA 有什么不一样？本文将从多个角度，深入解析搬瓦工 CN2 GIA 的独特之处。</description>
     </item>
     <item>
-      <title>搬瓦工VPS忘记密码怎么办？密码重置教程【2025】</title>
+      <title>搬瓦工VPS忘记密码怎么办？密码重置教程</title>
       <link>https://bandwagonghost.github.io/blog/bandwagonhost-root-password-modification/</link>
       <pubDate>Mon, 25 Aug 2025 00:00:00 +0000</pubDate>
       <guid>https://bandwagonghost.github.io/blog/bandwagonhost-root-password-modification/</guid>
       <description>详细介绍搬瓦工VPS忘记root密码后，如何通过KiwiVM控制面板快速重置和修改密码。包含完整的操作步骤、注意事项和常见问题解决方案，帮助用户轻松找回VPS访问权限。</description>
     </item>
     <item>
-      <title>2025年建站VPS推荐：最后为什么选择搬瓦工</title>
+      <title>建站VPS推荐：最后为什么选择搬瓦工</title>
       <link>https://bandwagonghost.github.io/blog/best-vps-for-website-bandwagonhost/</link>
       <pubDate>Sun, 17 Aug 2025 00:00:00 +0000</pubDate>
       <guid>https://bandwagonghost.github.io/blog/best-vps-for-website-bandwagonhost/</guid>
@@ -177,7 +177,7 @@
       <description>搬瓦工VPS流量超限后会暂停服务直到下月重置。本文详细介绍流量超限的后果、应对方法，以及如何监控和预防流量超限，帮助用户合理管理VPS流量使用。</description>
     </item>
     <item>
-      <title>搬瓦工测试IP大全及网络质量判断教程【2025】</title>
+      <title>搬瓦工测试IP大全及网络质量判断教程</title>
       <link>https://bandwagonghost.github.io/blog/bandwagonhost-test-ip/</link>
       <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://bandwagonghost.github.io/blog/bandwagonhost-test-ip/</guid>
@@ -205,7 +205,7 @@
       <description>基于我使用搬瓦工VPS的实际经验，分析搬瓦工做VPN的可行性、稳定性、性价比和实际效果，包含真实的使用感受和建议。</description>
     </item>
     <item>
-      <title>搬瓦工怎么样？我的真实使用体验分享【2025】</title>
+      <title>搬瓦工怎么样？我的真实使用体验分享</title>
       <link>https://bandwagonghost.github.io/blog/bandwagonhost-personal-experience/</link>
       <pubDate>Sun, 06 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://bandwagonghost.github.io/blog/bandwagonhost-personal-experience/</guid>
